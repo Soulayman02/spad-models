@@ -1,2 +1,18 @@
-# spad-models
-Single-Photon Avalanche Diodes (SPADs) Master's mini-project (IQMA) on how SPADs work: physical principles, detector design, performance limits and applications in quantum technologies. It includes a written report and Python models of two effects: dead-time saturation and the Hong–Ou–Mandel dip.
+# Single-Photon Avalanche Diodes (SPADs)
+
+Master's mini-project (IQMA). The report covers physical principles,
+detector design, limitations and applications of SPADs.
+
+`spad_figures.py` reproduces five effects from the report with simple
+models (illustrative, not measured data).
+
+## Run
+    pip install numpy matplotlib
+    python spad_figures.py
+
+## Results
+![Detection efficiency](pde.png)
+![Dark count rate](dcr.png)
+![Dead time](dead_time.png)
+![BB84 error rate](qber.png)
+![Hong-Ou-Mandel dip](hom_dip.png)
